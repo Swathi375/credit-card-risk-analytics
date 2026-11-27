@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.vscode/
+.streamlit/secrets.toml
+warehouse/*.sqlite-wal
+warehouse/*.sqlite-shm

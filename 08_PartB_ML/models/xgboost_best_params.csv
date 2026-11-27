@@ -1,0 +1,9 @@
+,0
+clf__colsample_bytree,0.7087055015743895
+clf__learning_rate,0.033353222920290956
+clf__max_depth,4.0
+clf__min_child_weight,10.0
+clf__n_estimators,321.0
+clf__reg_lambda,0.3645357696597098
+clf__scale_pos_weight,1.0
+clf__subsample,0.7292811728083021

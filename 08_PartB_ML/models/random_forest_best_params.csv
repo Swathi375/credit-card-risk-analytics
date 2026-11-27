@@ -1,0 +1,6 @@
+,0
+clf__n_estimators,300
+clf__min_samples_leaf,50
+clf__max_features,sqrt
+clf__max_depth,14
+clf__class_weight,
